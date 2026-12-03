@@ -2553,6 +2553,8 @@ document.addEventListener('spa:navigate',rebuildNav);
         .mentee-table tbody tr:hover td { background: rgba(201,169,97,0.05); transition: background 0.2s ease; }
         .mentee-table .mentee-name { color: #ffffff; font-weight: 600; white-space: nowrap; }
         .mentee-status { color: #c9a961; font-style: italic; font-size: 0.8rem; }
+        .mentee-period { display: block; margin-top: 0.2rem; font-size: 0.78rem; font-weight: 400; font-style: italic; color: #b8c5d0; }
+        [data-theme="light"] .mentee-period { color: #3d2820; }
         .mentee-table .focus-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.2rem; }
         .mentee-table .focus-list li { font-size: 0.83rem !important; color: #b8c5d0 !important; padding: 0 0 0 0.75rem !important; position: relative !important; margin-bottom: 0 !important; background: none !important; border-left: none !important; border-radius: 0 !important; transform: none !important; }
         .mentee-table .focus-list li:hover { background: none !important; border-left: none !important; transform: none !important; }
@@ -2665,7 +2667,10 @@ document.addEventListener('spa:navigate',rebuildNav);
                                 <td colspan="4">Individual Mentees</td>
                             </tr>
                             <tr>
-                                <td class="mentee-name">Subaita Rahman Supti</td>
+                                <td class="mentee-name">
+                                    Subaita Rahman Supti
+                                    <span class="mentee-period">2025 – Present</span>
+                                </td>
                                 <td>Independent University, Bangladesh (IUB)</td>
                                 <td><span class="mentee-status">ICTP PWF Intern 2025</span><br>BSc Physics (current)</td>
                                 <td>
@@ -2678,7 +2683,10 @@ document.addEventListener('spa:navigate',rebuildNav);
                             </tr>
 
                             <tr>
-                                <td class="mentee-name">Aroni Hassan Othoy</td>
+                                <td class="mentee-name">
+                                    Aroni Hassan Othoy
+                                    <span class="mentee-period">2026 – Present</span>
+                                </td>
                                 <td>Independent University, Bangladesh (IUB)</td>
                                 <td>BSc Physics (expected 2027)</td>
                                 <td>
@@ -2693,7 +2701,10 @@ document.addEventListener('spa:navigate',rebuildNav);
 
                             
                             <tr>
-                                <td class="mentee-name">Naima Alam Zikra</td>
+                                <td class="mentee-name">
+                                    Naima Alam Zikra
+                                    <span class="mentee-period">2025 – Present</span>
+                                </td>
                                 <td>Independent University, Bangladesh (IUB)</td>
                                 <td>BSc Physics (graduated 2026)</td>
                                 <td>
@@ -2705,7 +2716,11 @@ document.addEventListener('spa:navigate',rebuildNav);
                                 </td>
                             </tr>
                             
-                                <td class="mentee-name">Adita Ferdous</td>
+                            <tr>
+                                <td class="mentee-name">
+                                    Adita Ferdous
+                                    <span class="mentee-period">2026 – Present</span>
+                                </td>
                                 <td>BRAC University</td>
                                 <td>BSc Physics (current)</td>
                                 <td>
@@ -2717,7 +2732,10 @@ document.addEventListener('spa:navigate',rebuildNav);
                                 </td>
                             </tr>
                             <tr>
-                                <td class="mentee-name">Maisha Rahman</td>
+                                <td class="mentee-name">
+                                    Maisha Rahman
+                                    <span class="mentee-period">2025</span>
+                                </td>
                                 <td>University of Dhaka</td>
                                 <td>BSc Physics (current)</td>
                                 <td>
@@ -2728,62 +2746,54 @@ document.addEventListener('spa:navigate',rebuildNav);
                                     </ul>
                                 </td>
                             </tr>
+
                             <tr>
+                                <td class="mentee-name">
+                                    Radit Raian
+                                    <span class="mentee-period">2025 – Present</span>
+                                </td>
+                                <td>
+                                    Adamjee Cantonment College (HSC 2026)
+                                    <br><br>
+                                    Center for Astronomy, Space Science and
+                                    Astrophysics (CASSA), IUB
+                                </td>
+                                <td>
+                                    Research Intern, CASSA
+                                    <br>
+                                    <span class="mentee-status">
+                                        Silver Medalist, OWAO 2025
+                                    </span>
+                                    <br>
+                                    Bronze Medalist, IAO 2025
+                                    <br>
+                                    Gold Awardee, IAAC 2025
+                                    <br>
+                                    Gold Medalist, USAAAO 2026
+                                </td>
+                                <td>
+                                    <ul class="focus-list">
+                                        <li>Bayesian Statistics &amp; Statistical Inference</li>
+                                        <li>Physics-Informed Neural Networks (PINNs)</li>
+                                        <li>Scientific Research Methodology</li>
+                                        <li>Computational Astrophysics &amp; Scientific Machine Learning</li>
+                                        <li>Astronomy &amp; Astrophysics Olympiad Preparation</li>
+                                        <li>
+                                            <a href="https://radit-raian.github.io/"
+                                               target="_blank" rel="noopener noreferrer">Website</a>
+                                            ·
+                                            <a href="https://bd.linkedin.com/in/raditraian"
+                                               target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
 
-
-<tr>
-    <td class="mentee-name">
-        <a href="https://radit-raian.github.io/"
-           target="_blank" rel="noopener noreferrer">
-            Radit Raian
-        </a>
-        <br>
-        <span style="font-size: 0.78rem; color: #b8c5d0;
-                     font-style: italic;">
-            2025 – Present
-        </span>
-    </td>
-    <td>
-        Adamjee Cantonment College (HSC 2026)
-        <br><br>
-        Center for Astronomy, Space Science and
-        Astrophysics (CASSA), IUB
-    </td>
-    <td>
-        Research Intern, CASSA
-        <br>
-        <span class="mentee-status">
-            Silver Medalist, OWAO 2025
-        </span>
-        <br>
-        Bronze Medalist, IAO 2025
-        <br>
-        Gold Awardee, IAAC 2025
-        <br>
-        Gold Medalist, USAAAO 2026
-    </td>
-    <td>
-        <ul class="focus-list">
-            <li>Bayesian Statistics &amp; Statistical Inference</li>
-            <li>Physics-Informed Neural Networks (PINNs)</li>
-            <li>Scientific Research Methodology</li>
-            <li>Computational Astrophysics &amp; Scientific Machine Learning</li>
-            <li>Astronomy &amp; Astrophysics Olympiad Preparation</li>
-            <li>
-                <a href="https://radit-raian.github.io/"
-                   target="_blank" rel="noopener noreferrer">Website</a>
-                ·
-                <a href="https://bd.linkedin.com/in/raditraian"
-                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </li>
-        </ul>
-    </td>
-</tr>
-
-
-
-                                
-                                <td class="mentee-name">Saidul Hossain Al-Amin</td>
+                            <tr>
+                                <td class="mentee-name">
+                                    Saidul Hossain Al-Amin
+                                    <span class="mentee-period">2025</span>
+                                </td>
                                 <td>North South University</td>
                                 <td><span class="mentee-status">Bronze Awardee, IAAC</span><br>BSc ECE/EEE (current)</td>
                                 <td>
@@ -2795,7 +2805,10 @@ document.addEventListener('spa:navigate',rebuildNav);
                                 </td>
                             </tr>
                             <tr>
-                                <td class="mentee-name">Neyaz Ahmed</td>
+                                <td class="mentee-name">
+                                    Neyaz Ahmed
+                                    <span class="mentee-period">2025 – 2026</span>
+                                </td>
                                 <td>Shahjalal University of Science and Technology (BSc)<br>North South University (MSc)</td>
                                 <td>Petroleum Eng. (BSc)<br>Applied Math &amp; Comp. Sci (MSc)</td>
                                 <td>
