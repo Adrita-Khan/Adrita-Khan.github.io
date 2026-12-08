@@ -14,7 +14,7 @@
   },
   "theme": {
     "default": "dark",
-    "accent": "#c9a961",
-    "accentLight": "#d4b56d"
+    "accent": "#ecce92",
+    "accentLight": "#f1d8a4"
   }
 }

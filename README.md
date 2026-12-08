@@ -34,7 +34,7 @@ This repository hosts the source code for my academic portfolio website: **[adri
 | [**Publications**](https://adrita-khan.github.io/publications) | Papers & manuscripts |
 | [**Academic Experience**](https://adrita-khan.github.io/academic_experience) | Teaching, mentorship & service |
 | [**Achievements**](https://adrita-khan.github.io/achievements) | Awards, schools & participations |
-| [**Notes**](https://adrita-khan.github.io/notes) | Study notes & learning resources |
+| [**Blog**](https://adrita-khan.github.io/notes) | Posts, study notes & learning resources |
 ---
 
 ## Technical Stack

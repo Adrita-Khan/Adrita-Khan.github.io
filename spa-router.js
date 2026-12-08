@@ -124,13 +124,13 @@
     st.id = 'scroll-ring-css';          /* deliberately NOT data-spa: survives page swaps */
     st.textContent =
       '.scroll-to-top .scroll-ring{position:absolute;inset:-1.5px;border-radius:50%;' +
-        'pointer-events:none;z-index:0;--p:0;--ring:#ecd08a;' +
+        'pointer-events:none;z-index:0;--p:0;--ring:#e8ca8e;' +
         'background:conic-gradient(var(--ring) calc(var(--p) * 360deg),transparent 0);' +
         '-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));' +
         'mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));}' +
-      '.scroll-to-top:hover .scroll-ring{--ring:#f6e2a8;}' +
-      '[data-theme="light"] .scroll-to-top .scroll-ring{--ring:#9a7320;}' +
-      '[data-theme="light"] .scroll-to-top:hover .scroll-ring{--ring:#7d5c10;}';
+      '.scroll-to-top:hover .scroll-ring{--ring:#efdaaf;}' +
+      '[data-theme="light"] .scroll-to-top .scroll-ring{--ring:#86621c;}' +
+      '[data-theme="light"] .scroll-to-top:hover .scroll-ring{--ring:#6e5016;}';
     document.head.appendChild(st);
   }
 

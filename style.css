@@ -7,9 +7,9 @@
    than clashing. Individual pages may still override locally.
 
    Palette
-     --gold-primary  #c9a961    main accent
-     --gold-light    #d4b56d    hover / highlight
-     --gold-dark     #b89d55    pressed / deep accent
+     --gold-primary  #ecce92    main accent
+     --gold-light    #f1d8a4    hover / highlight
+     --gold-dark     #c7ad79    pressed / deep accent
      --bg-dark       #0a0e14    gradient stop 1 
      --bg-mid        #0f1923    gradient stop 2
      --bg-light      #152232    gradient stop 3
@@ -19,16 +19,16 @@
    ========================================================================= */
 
 :root {
-    --gold-primary: #c9a961;
-    --gold-light:   #d4b56d;
-    --gold-dark:    #b89d55;
+    --gold-primary: #ecce92;
+    --gold-light:   #f1d8a4;
+    --gold-dark:    #c7ad79;
     --bg-dark:      #0a0e14;
     --bg-mid:       #0f1923;
     --bg-light:     #152232;
     --text-light:   #ffffff;
     --text-body:    #b8c5d0;
     --text-muted:   #6e7f8e;
-    --glow-gold:    rgba(201, 169, 97, 0.4);
+    --glow-gold:    rgba(236, 206, 146, 0.4);
 }
 
 /* ---------- Reset ------------------------------------------------------- */
@@ -70,8 +70,8 @@ a:hover {
     width: 100%;
     height: 100%;
     background:
-        radial-gradient(ellipse 80% 50% at 20% 80%, rgba(201, 169, 97, 0.12) 0%, transparent 50%),
-        radial-gradient(ellipse 60% 40% at 80% 20%, rgba(201, 169, 97, 0.08) 0%, transparent 50%),
+        radial-gradient(ellipse 80% 50% at 20% 80%, rgba(236, 206, 146, 0.12) 0%, transparent 50%),
+        radial-gradient(ellipse 60% 40% at 80% 20%, rgba(236, 206, 146, 0.08) 0%, transparent 50%),
         radial-gradient(ellipse 100% 60% at 50% 50%, rgba(255, 255, 255, 0.02) 0%, transparent 50%);
     z-index: 0;
     pointer-events: none;
@@ -116,7 +116,7 @@ a:hover {
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     padding: 1.5rem 0;
-    border-bottom: 1px solid rgba(201, 169, 97, 0.15);
+    border-bottom: 1px solid rgba(236, 206, 146, 0.15);
     display: flex;
     justify-content: center;
     overflow-x: hidden;
@@ -140,8 +140,8 @@ a:hover {
 
 .nav-list a {
     display: block;
-    background: rgba(201, 169, 97, 0.08);
-    border: 1px solid rgba(201, 169, 97, 0.2);
+    background: rgba(236, 206, 146, 0.08);
+    border: 1px solid rgba(236, 206, 146, 0.2);
     border-radius: 25px;
     padding: 0.7rem 1.2rem;
     text-decoration: none;
@@ -158,19 +158,19 @@ a:hover {
 }
 
 .nav-list a:hover {
-    background: rgba(201, 169, 97, 0.2);
-    border-color: rgba(201, 169, 97, 0.4);
+    background: rgba(236, 206, 146, 0.2);
+    border-color: rgba(236, 206, 146, 0.4);
     transform: translateY(-3px);
     color: var(--gold-primary);
-    box-shadow: 0 5px 15px rgba(201, 169, 97, 0.3);
+    box-shadow: 0 5px 15px rgba(236, 206, 146, 0.3);
 }
 
 /* Active nav link — current page */
 .nav-list a.active {
-    background: rgba(201, 169, 97, 0.22);
-    border-color: rgba(201, 169, 97, 0.55);
+    background: rgba(236, 206, 146, 0.22);
+    border-color: rgba(236, 206, 146, 0.55);
     color: var(--gold-light);
-    box-shadow: 0 4px 14px rgba(201, 169, 97, 0.18);
+    box-shadow: 0 4px 14px rgba(236, 206, 146, 0.18);
 }
 
 /* ---------- Side-nav arrows (prev / next page) ------------------------- */
@@ -183,8 +183,8 @@ a:hover {
     flex-direction: column;
     align-items: center;
     gap: 8px;
-    background: rgba(201, 169, 97, 0.08);
-    border: 1px solid rgba(201, 169, 97, 0.2);
+    background: rgba(236, 206, 146, 0.08);
+    border: 1px solid rgba(236, 206, 146, 0.2);
     text-decoration: none;
     color: var(--gold-primary);
     backdrop-filter: blur(10px);
@@ -208,19 +208,19 @@ a:hover {
 }
 
 .side-nav-left:hover {
-    background: rgba(201, 169, 97, 0.16);
-    border-color: rgba(201, 169, 97, 0.45);
+    background: rgba(236, 206, 146, 0.16);
+    border-color: rgba(236, 206, 146, 0.45);
     padding-left: 14px;
     color: var(--gold-light);
-    box-shadow: 6px 0 30px rgba(201, 169, 97, 0.2), 2px 0 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 6px 0 30px rgba(236, 206, 146, 0.2), 2px 0 10px rgba(0, 0, 0, 0.3);
 }
 
 .side-nav-right:hover {
-    background: rgba(201, 169, 97, 0.16);
-    border-color: rgba(201, 169, 97, 0.45);
+    background: rgba(236, 206, 146, 0.16);
+    border-color: rgba(236, 206, 146, 0.45);
     padding-right: 14px;
     color: var(--gold-light);
-    box-shadow: -6px 0 30px rgba(201, 169, 97, 0.2), -2px 0 10px rgba(0, 0, 0, 0.3);
+    box-shadow: -6px 0 30px rgba(236, 206, 146, 0.2), -2px 0 10px rgba(0, 0, 0, 0.3);
 }
 
 .side-nav-label {
@@ -266,8 +266,8 @@ a:hover {
 .btn,
 .read-more-btn {
     display: inline-block;
-    background: linear-gradient(135deg, rgba(201, 169, 97, 0.35) 0%, rgba(180, 150, 80, 0.25) 100%);
-    border: 1px solid rgba(201, 169, 97, 0.45);
+    background: linear-gradient(135deg, rgba(236, 206, 146, 0.35) 0%, rgba(195, 169, 116, 0.25) 100%);
+    border: 1px solid rgba(236, 206, 146, 0.45);
     border-radius: 50px;
     padding: 0.9rem 1.8rem;
     font-size: 0.95rem;
@@ -280,11 +280,11 @@ a:hover {
 
 .btn:hover,
 .read-more-btn:hover {
-    background: linear-gradient(135deg, rgba(201, 169, 97, 0.7) 0%, rgba(212, 181, 109, 0.55) 100%);
-    border-color: rgba(201, 169, 97, 0.9);
+    background: linear-gradient(135deg, rgba(236, 206, 146, 0.7) 0%, rgba(241, 216, 164, 0.55) 100%);
+    border-color: rgba(236, 206, 146, 0.9);
     color: var(--bg-dark);
     transform: translateY(-2px);
-    box-shadow: 0 10px 20px rgba(201, 169, 97, 0.3);
+    box-shadow: 0 10px 20px rgba(236, 206, 146, 0.3);
 }
 
 /* ---------- Containers ------------------------------------------------- */
@@ -306,7 +306,7 @@ footer {
     color: var(--text-body);
     text-align: center;
     padding: 1.2rem 1rem;
-    border-top: 1px solid rgba(201, 169, 97, 0.15);
+    border-top: 1px solid rgba(236, 206, 146, 0.15);
     font-size: 0.9rem;
 }
 

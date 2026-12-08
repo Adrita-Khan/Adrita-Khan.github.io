@@ -25,6 +25,18 @@ window.AK_SEARCH_IDX = [
   },
   {
     page: "index.html", pageLabel: "Home",
+    title: "Publication — Extending the cosmic distance ladder to high redshifts with Gamma-Ray Bursts",
+    snippet: "Aldowma, Razzaque, Sajjad, A. Khan. PoS(HEASA2026) 031. DOI: 10.22323/1.549.0031.",
+    keywords: "home publication grb gamma-ray bursts cosmology ladder hubble diagram heasa 2026 10.22323/1.549.0031"
+  },
+  {
+    page: "index.html", pageLabel: "Home",
+    title: "Publication — Monte Carlo sampling of spectral parameter uncertainties for Fermi GBM GRBs",
+    snippet: "Sajjad, Aldowma, A. Khan, Razzaque. PoS(HEASA2026) 032. DOI: 10.22323/1.549.0032.",
+    keywords: "home publication grb gamma-ray bursts monte carlo machine learning fermi gbm pca heasa 2026 10.22323/1.549.0032"
+  },
+  {
+    page: "index.html", pageLabel: "Home",
     title: "Publication — E-PCN: Jet Tagging with Explainable Particle Chebyshev Networks",
     snippet: "Md Raqibul Islam†, Adrita Khan† et al. arXiv:2512.07420. Jet tagging using explainable Particle Chebyshev Networks with kinematic features. Submitted to Journal of High Energy Physics.",
     keywords: "home publication e-pcn jet tagging explainable particle chebyshev networks kinematic features high energy physics arxiv 2512.07420 graph neural network lhc particle physics islam"
@@ -32,7 +44,7 @@ window.AK_SEARCH_IDX = [
   {
     page: "index.html", pageLabel: "Home",
     title: "Publication — RGC: Radio AGN Classifier (Semi-Supervised Deep Learning), A&A 2026",
-    snippet: "M. S. Hossain, A. Khan et al. Astronomy & Astrophysics, Volume 714, A5 (2026). DOI: 10.1051/0004-6361/202557828. Semi-supervised multi-class model for VLA images of bent radio AGNs. BYOL, E2CNN.",
+    snippet: "M. S. Hossain, A. Khan et al. Astronomy & Astrophysics, Volume 714, A5 (2026). DOI: 10.1051/0004-6361/202557828. Semi-supervised multi-class model for VLA radio AGN images. BYOL, E2CNN.",
     keywords: "home publication rgc radio agn classifier semi-supervised deep learning vla bent radio galaxies astronomy astrophysics a&a volume 714 a5 2026 doi 10.1051/0004-6361/202557828 byol e2cnn nat wat"
   },
   {
@@ -49,15 +61,21 @@ window.AK_SEARCH_IDX = [
   },
   {
     page: "index.html", pageLabel: "Home",
+    title: "Position — Research Collaborator, CCDS, IUB (Sep 2026–Present)",
+    snippet: "Remote research collaboration with the Center for Computational and Data Sciences (CCDS), Independent University, Bangladesh.",
+    keywords: "home position ccds iub independent university bangladesh research collaborator remote september 2026 present"
+  },
+  {
+    page: "index.html", pageLabel: "Home",
     title: "Position — Research Assistant, CCDS, IUB (Dec 2024–Sep 2026)",
     snippet: "Full-time Research Assistant at the Center for Computational and Data Sciences (CCDS), ComPAs Wing, Independent University Bangladesh. Cosmological data analysis, jet tagging, ML in astrophysics.",
     keywords: "home position research assistant ccds compas center computational data sciences independent university bangladesh iub december 2024 september 2026 full-time employed cosmological data analysis jet tagging"
   },
   {
     page: "index.html", pageLabel: "Home",
-    title: "Position — Research Collaborator, CAPP, University of Johannesburg (Apr 2025–Aug 2026)",
+    title: "Position — Research Collaborator, CAPP, University of Johannesburg (Apr 2025–Present)",
     snippet: "Remote collaboration at Centre for Astro-Particle Physics, University of Johannesburg, South Africa. High-energy astrophysics, astro-particle physics.",
-    keywords: "home position research collaborator capp centre astro-particle physics university johannesburg south africa remote april 2025 august 2026 high energy"
+    keywords: "home position research collaborator capp centre astro-particle physics university johannesburg south africa remote april 2025 present high energy"
   },
   {
     page: "index.html", pageLabel: "Home",
@@ -186,7 +204,7 @@ window.AK_SEARCH_IDX = [
   {
     page: "research.html", pageLabel: "Research",
     title: "Neural Differential Models — Neural ODEs",
-    snippet: "Neural ODE and traffic flow modeling using neural differential equations for dynamical systems.",
+    snippet: "Neural ODEs for physics and astrophysics: continuous-depth networks modeling stellar evolution, gravitational dynamics and time-dependent phenomena.",
     keywords: "research neural ode neural differential models traffic flow modeling dynamical systems ordinary differential equations physics engineering"
   },
   {
@@ -225,27 +243,39 @@ window.AK_SEARCH_IDX = [
   ══════════════════════════════════════════════════ */
   {
     page: "publications.html", pageLabel: "Publications",
-    title: "P1 — RGC-BENT: A Novel Dataset for Bent Radio Galaxy Classification",
+    title: "P1 — Extending the cosmic distance ladder to high redshifts with Gamma-Ray Bursts",
+    snippet: "Aldowma, Razzaque, Sajjad, A. Khan. PoS(HEASA2026) 031. DOI: 10.22323/1.549.0031.",
+    keywords: "publications p1 grb gamma-ray bursts cosmology ladder hubble diagram heasa 2026 10.22323/1.549.0031"
+  },
+  {
+    page: "publications.html", pageLabel: "Publications",
+    title: "P2 — Monte Carlo sampling of spectral parameter uncertainties for Fermi GBM GRBs",
+    snippet: "Sajjad, Aldowma, A. Khan, Razzaque. PoS(HEASA2026) 032. DOI: 10.22323/1.549.0032.",
+    keywords: "publications p2 grb gamma-ray bursts monte carlo machine learning fermi gbm pca heasa 2026 10.22323/1.549.0032"
+  },
+  {
+    page: "publications.html", pageLabel: "Publications",
+    title: "P3 — RGC-Bent: A Novel Dataset for Bent Radio Galaxy Classification",
     snippet: "Hossain, Asad, Saikia, Adrita Khan et al. IEEE ICIP 2025, Anchorage, AK. DOI: 10.1109/ICIP55913.2025.11084387. arXiv:2505.19249. ConvNeXT, NAT, WAT classification.",
-    keywords: "publications p1 rgc-bent novel dataset bent radio galaxy classification ieee icip 2025 anchorage alaska doi 10.1109 arxiv 2505.19249 convnext nat wat radio astronomy machine learning deep learning agn hossain asad saikia khan iftee rajib momen amin ali rahman"
+    keywords: "publications p3 rgc-bent novel dataset bent radio galaxy classification ieee icip 2025 anchorage alaska doi 10.1109 arxiv 2505.19249 convnext nat wat radio astronomy machine learning deep learning agn hossain asad saikia khan iftee rajib momen amin ali rahman"
   },
   {
     page: "publications.html", pageLabel: "Publications",
-    title: "P2 — RGC: A Radio AGN Classifier Based on Deep Learning. I. Semi-Supervised Multi-Class Model for VLA Images",
-    snippet: "Hossain, Shahal, Asad, Saikia, A. Khan et al. Astronomy & Astrophysics, Volume 714, A5 (2026). DOI: 10.1051/0004-6361/202557828. Semi-supervised BYOL + E2CNN model for VLA bent radio AGN images. Open Access journal article.",
-    keywords: "publications p2 rgc radio agn classifier deep learning semi-supervised multi-class vla images bent radio agn astronomy astrophysics a&a volume 714 a5 2026 doi 10.1051/0004-6361/202557828 edp sciences open access byol e2cnn hossain shahal asad saikia khan akter ali amin guha hasan jihad momen sen rahman nat wat journal"
+    title: "P4 — RGC: A Radio AGN Classifier Based on Deep Learning. I. Semi-Supervised Multi-Class Model for VLA Images",
+    snippet: "Hossain, Shahal, Asad, Saikia, A. Khan et al. Astronomy & Astrophysics, Volume 714, A5 (2026). DOI: 10.1051/0004-6361/202557828. Semi-supervised BYOL + E2CNN model for VLA radio AGN images. Open Access journal article.",
+    keywords: "publications p4 rgc radio agn classifier deep learning semi-supervised multi-class vla images bent radio agn astronomy astrophysics a&a volume 714 a5 2026 doi 10.1051/0004-6361/202557828 edp sciences open access byol e2cnn hossain shahal asad saikia khan akter ali amin guha hasan jihad momen sen rahman nat wat journal"
   },
   {
     page: "publications.html", pageLabel: "Publications",
-    title: "P3 — RGC: Radio AGN Classifier — Semi-Supervised Deep Learning for VLA Images (arXiv preprint)",
+    title: "P5 — RGC: Radio AGN Classifier — Semi-Supervised Deep Learning for VLA Images (arXiv preprint)",
     snippet: "Hossain, Shahal, A. Khan et al. arXiv:2510.22190. Semi-supervised BYOL + E2CNN model for VLA bent radio AGN images. Submitted to Astronomy & Astrophysics.",
-    keywords: "publications p3 rgc radio agn classifier semi-supervised deep learning vla images bent radio agn arxiv 2510.22190 byol e2cnn astronomy astrophysics hossain shahal khan asad saikia akter ali amin momen hasan rahman nat wat"
+    keywords: "publications p5 rgc radio agn classifier semi-supervised deep learning vla images bent radio agn arxiv 2510.22190 byol e2cnn astronomy astrophysics hossain shahal khan asad saikia akter ali amin momen hasan rahman nat wat"
   },
   {
     page: "publications.html", pageLabel: "Publications",
-    title: "P4 — E-PCN: Jet Tagging with Explainable Particle Chebyshev Networks",
+    title: "P6 — E-PCN: Jet Tagging with Explainable Particle Chebyshev Networks",
     snippet: "Islam†, Adrita Khan†, Hossain et al. arXiv:2512.07420. Graph neural network for jet tagging with explainable AI and kinematic features. Submitted to Journal of High Energy Physics (JHEP).",
-    keywords: "publications p4 e-pcn jet tagging explainable particle chebyshev networks kinematic features arxiv 2512.07420 journal high energy physics jhep lhc graph neural network xai islam khan hossain siddiqui hossan momen ali rahman"
+    keywords: "publications p6 e-pcn jet tagging explainable particle chebyshev networks kinematic features arxiv 2512.07420 journal high energy physics jhep lhc graph neural network xai islam khan hossain siddiqui hossan momen ali rahman"
   },
 
   /* ══════════════════════════════════════════════════
@@ -302,7 +332,7 @@ window.AK_SEARCH_IDX = [
   {
     page: "education.html", pageLabel: "Education",
     title: "Astronomy Club, Universiti Sains Malaysia — Exco & Member",
-    snippet: "Elected Student Representative (Exco) 2019–2020, Member 2019–Present. Represented students from 10+ nationalities. Stargazing sessions, public outreach, workshops, training, and Physics colloquia.",
+    snippet: "Elected Student Representative (Exco) 2019–2020, Member 2019–2023. Represented students from 10+ nationalities. Stargazing sessions, public outreach, workshops, training, and Physics colloquia.",
     keywords: "education astronomy club universiti sains malaysia usm elected student representative exco leadership outreach stargazing workshops physics colloquia cross-cultural collaboration"
   },
   {
@@ -453,8 +483,14 @@ window.AK_SEARCH_IDX = [
   ══════════════════════════════════════════════════ */
   {
     page: "academic_experience.html", pageLabel: "Experience",
+    title: "Research Collaborator — CCDS, IUB (Sep 2026–Present)",
+    snippet: "Remote research collaboration with the Center for Computational and Data Sciences (CCDS), Independent University, Bangladesh.",
+    keywords: "academic experience ccds iub independent university bangladesh research collaborator remote september 2026 present"
+  },
+  {
+    page: "academic_experience.html", pageLabel: "Experience",
     title: "Full-time Research Assistant — CCDS, ComPAs Wing, IUB (Dec 2024–Sep 2026)",
-    snippet: "Cosmological data analysis and pipeline development for radio astronomical sources. Jet tagging using PCN with interaction features. Scientific code benchmarking, ML applications in astrophysics.",
+    snippet: "Cosmological data analysis and pipeline development for radio astronomical sources. Jet tagging using PCN with interaction features. Scientific code benchmarking, ML applications in astrophysics. Papers: E-PCN jet tagging preprint, RGC-Bent (IEEE ICIP 2025), RGC radio AGN classifier (A&A 2026).",
     keywords: "academic experience full-time research assistant ccds compas wing iub independent university bangladesh december 2024 september 2026 cosmological data analysis pipeline radio astronomical jet tagging pcn ml benchmarking"
   },
   {
@@ -465,9 +501,9 @@ window.AK_SEARCH_IDX = [
   },
   {
     page: "academic_experience.html", pageLabel: "Experience",
-    title: "Research Collaborator — CAPP, University of Johannesburg (Apr 2025–Aug 2026)",
-    snippet: "Remote collaboration on astro-particle physics and cosmology. Data analysis and computational modeling for high-energy astrophysics. International publications.",
-    keywords: "academic experience research collaborator capp centre astro-particle physics university johannesburg south africa remote april 2025 high-energy astrophysics data analysis computational modeling publications"
+    title: "Research Collaborator — CAPP, University of Johannesburg (Apr 2025–Present)",
+    snippet: "Remote collaboration on astro-particle physics and cosmology. Data analysis and computational modeling for high-energy astrophysics. Co-authored two HEASA 2026 papers: extending the cosmic distance ladder with gamma-ray bursts (PoS 031) and Monte Carlo sampling of Fermi GBM spectral uncertainties for machine learning (PoS 032).",
+    keywords: "academic experience research collaborator capp centre astro-particle physics university johannesburg south africa remote april 2025 present high-energy astrophysics data analysis computational modeling publications"
   },
   {
     page: "academic_experience.html", pageLabel: "Experience",
@@ -478,13 +514,13 @@ window.AK_SEARCH_IDX = [
   {
     page: "academic_experience.html", pageLabel: "Experience",
     title: "Research Collaborator — CASSA, IUB (Aug 2025–Apr 2026)",
-    snippet: "Development of astrophysical simulation models. Observational studies and analytical methods. Student mentoring.",
+    snippet: "Development of astrophysical simulation models. Observational studies and analytical methods. Student mentoring. Co-authored the RGC radio AGN classifier paper (A&A 2026).",
     keywords: "academic experience research collaborator cassa center astronomy space science astrophysics iub august 2025 april 2026 simulation models observational studies mentoring"
   },
   {
     page: "academic_experience.html", pageLabel: "Experience",
     title: "Research Intern — CASSA, IUB (Apr 2024–Aug 2025)",
-    snippet: "Initiated radio astronomy classification projects for galaxy morphologies. Data curation and preliminary analysis for source identification.",
+    snippet: "Initiated radio astronomy classification projects for galaxy morphologies. Data curation and preliminary analysis for source identification. Co-authored RGC-Bent (IEEE ICIP 2025).",
     keywords: "academic experience research intern cassa iub april 2024 august 2025 radio astronomy classification galaxy morphologies data curation source identification"
   },
   {
