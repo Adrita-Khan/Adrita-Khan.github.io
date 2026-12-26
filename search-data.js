@@ -343,139 +343,139 @@ window.AK_SEARCH_IDX = [
   },
 
   /* ══════════════════════════════════════════════════
-     ACHIEVEMENTS  (achievements.html)
+     ACADEMIC HIGHLIGHTS  (academic_highlights.html)
   ══════════════════════════════════════════════════ */
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Dean's List — Universiti Sains Malaysia (Semesters II, III, VI)",
     snippet: "Dean's List awardee for outstanding academic achievement in Semesters II, III, and VI at Universiti Sains Malaysia (USM).",
-    keywords: "achievements dean's list outstanding academic achievement semesters ii iii vi universiti sains malaysia usm honor"
+    keywords: "academic highlights achievements dean's list outstanding academic achievement semesters ii iii vi universiti sains malaysia usm honor"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "BCGS Scholarship — MSc Astrophysics, University of Bonn (2026)",
     snippet: "Bonn-Cologne Graduate School of Physics and Astronomy (BCGS) Scholarship for Master's in Astrophysics at the University of Bonn (Rheinische Friedrich-Wilhelms-Universität Bonn), 2026.",
-    keywords: "achievements bcgs bonn-cologne graduate school physics astronomy scholarship masters astrophysics university bonn rheinische friedrich-wilhelms-universitat 2026"
+    keywords: "academic highlights achievements bcgs bonn-cologne graduate school physics astronomy scholarship masters astrophysics university bonn rheinische friedrich-wilhelms-universitat 2026"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Accepted — Master's in Sciences of the Universe, Université PSL / Observatoire de Paris (2026)",
     snippet: "Selected for Master's Program in Sciences of the Universe and Space Technologies (M1), Université Paris Sciences et Lettres (PSL) — Observatoire de Paris, Paris, France, 2026.",
-    keywords: "achievements masters sciences universe space technologies m1 universite paris sciences lettres psl observatoire de paris france 2026"
+    keywords: "academic highlights achievements masters sciences universe space technologies m1 universite paris sciences lettres psl observatoire de paris france 2026"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Bangladesh Ministry of Education Nominee — Stipendium Hungaricum Scholarship (2024)",
     snippet: "Bangladesh Ministry of Education Nominee for the Stipendium Hungaricum Scholarship, 2024. Master's Program in Nuclear Energetics, Hungary. Nominated for Eötvös Loránd University and University of Pécs.",
-    keywords: "achievements bangladesh ministry education nominee stipendium hungaricum scholarship 2024 masters nuclear energetics hungary eotvos lorand university pecs"
+    keywords: "academic highlights achievements bangladesh ministry education nominee stipendium hungaricum scholarship 2024 masters nuclear energetics hungary eotvos lorand university pecs"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Perimeter Institute — Field-level & Simulation-based Inference for Cosmology (2026)",
     snippet: "Virtual Participant at Perimeter Institute workshop on Advancing Field-level and Simulation-based Inference for Cosmology. June 8–12, 2026.",
-    keywords: "achievements perimeter institute field-level simulation-based inference cosmology 2026 virtual participant june workshop"
+    keywords: "academic highlights achievements perimeter institute field-level simulation-based inference cosmology 2026 virtual participant june workshop"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "ICTP PWF — Navigating PhD Applications in Physics (2026)",
     snippet: "ICTP PWF Professional Development Series: Navigating Master's and PhD Applications in Physics and Related Fields. Practical Seminar, May 26, 2026.",
-    keywords: "achievements ictp pwf professional development navigating masters phd applications physics 2026 seminar may"
+    keywords: "academic highlights achievements ictp pwf professional development navigating masters phd applications physics 2026 seminar may"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "ICTP PWF Bangladesh — School on General Relativity and Cosmology (2025)",
     snippet: "ICTP PWF Bangladesh School on General Relativity and Cosmology, 2025. Participant.",
-    keywords: "achievements ictp pwf bangladesh school general relativity cosmology 2025 participant"
+    keywords: "academic highlights achievements ictp pwf bangladesh school general relativity cosmology 2025 participant"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "CASSA Journal Talk — Radio Frequency Interference in Radio Sky (2025)",
     snippet: "Speaker at Journal Talk 2, CASSA, IUB, 2025. Topic: Detecting radio frequency interference in radio sky imagery.",
-    keywords: "achievements cassa journal talk radio frequency interference rfi radio sky imagery speaker 2025 iub"
+    keywords: "academic highlights achievements cassa journal talk radio frequency interference rfi radio sky imagery speaker 2025 iub"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "CERN Summer Particle Astrophysics Workshop (2024)",
     snippet: "Participant at CERN Summer Particle Astrophysics Workshop 2024.",
-    keywords: "achievements cern summer particle astrophysics workshop 2024 participant"
+    keywords: "academic highlights achievements cern summer particle astrophysics workshop 2024 participant"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "CCDS 2nd Workshop on Deep Learning Code Management (2024)",
     snippet: "Research Intern Candidate at CCDS 2nd Workshop on Deep Learning Code Management, IUB, 2024.",
-    keywords: "achievements ccds workshop deep learning code management iub 2024 research intern candidate"
+    keywords: "academic highlights achievements ccds workshop deep learning code management iub 2024 research intern candidate"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Bangladesh Olympiad on Astronomy and Astrophysics — Academic Volunteer (2024)",
     snippet: "Academic Volunteer at Bangladesh Olympiad on Astronomy and Astrophysics, 2024, IUB.",
-    keywords: "achievements bangladesh olympiad astronomy astrophysics academic volunteer 2024 iub"
+    keywords: "academic highlights achievements bangladesh olympiad astronomy astrophysics academic volunteer 2024 iub"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "ICTP School on Quantum Field Theory, PWF Bangladesh (2024)",
     snippet: "Participant at ICTP School on Quantum Field Theory, PWF Bangladesh, 2024.",
-    keywords: "achievements ictp school quantum field theory pwf bangladesh 2024 participant"
+    keywords: "academic highlights achievements ictp school quantum field theory pwf bangladesh 2024 participant"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "DPS IUB Summer School — Quantum World (2024)",
     snippet: "DPS IUB Summer School 2024: Glimpses into the Quantum World - Information, Technology, and Applications.",
-    keywords: "achievements dps iub summer school quantum world information technology applications 2024"
+    keywords: "academic highlights achievements dps iub summer school quantum world information technology applications 2024"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Workshop — Decoding the Universe, University of Malaya (2023)",
     snippet: "Workshop on Decoding the Universe, 2023. Organized by the Radio Cosmology Research Laboratory, University of Malaya.",
-    keywords: "achievements workshop decoding universe radio cosmology research laboratory university malaya 2023"
+    keywords: "academic highlights achievements workshop decoding universe radio cosmology research laboratory university malaya 2023"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "NCTS-TCA Summer Student Program (2022)",
     snippet: "NCTS-TCA Summer Student Program, 2022, Online.",
-    keywords: "achievements ncts tca summer student program 2022 online taiwan"
+    keywords: "academic highlights achievements ncts tca summer student program 2022 online taiwan"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "9th Bangladesh Astro Olympiad — National Participant & Regional Champion (2014)",
     snippet: "9th Bangladesh Astro Olympiad: National Round Participant representing Faridpur. Regional Round Champion and Organizing Member, 2014.",
-    keywords: "achievements 9th bangladesh astro olympiad national round participant faridpur regional champion organizing member 2014"
+    keywords: "academic highlights achievements 9th bangladesh astro olympiad national round participant faridpur regional champion organizing member 2014"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "National Science and Technology Fair — Runner-up & Representative (2014–2015)",
     snippet: "35th National Science and Technology Fair: Runner-up in Science Public Speaking (2014). School Representative (2014). 36th Fair: College Representative (2015).",
-    keywords: "achievements national science technology fair runner-up science public speaking 35th 36th school college representative 2014 2015"
+    keywords: "academic highlights achievements national science technology fair runner-up science public speaking 35th 36th school college representative 2014 2015"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Intra College English Poetry Competition — Champion (2015)",
     snippet: "Champion at Intra College English Poetry Competition, 2015.",
-    keywords: "achievements intra college english poetry competition champion 2015"
+    keywords: "academic highlights achievements intra college english poetry competition champion 2015"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "The Daily Star Spelling Bee — Regional Winner (2013 & 2014)",
     snippet: "Winner of The Daily Star Spelling Bee Regional Round, 2014. Winner of The Daily Star Spelling Bee Regional Round, 2013.",
-    keywords: "achievements daily star spelling bee regional winner 2013 2014"
+    keywords: "academic highlights achievements daily star spelling bee regional winner 2013 2014"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Professional Membership — American Physical Society (APS)",
     snippet: "Member of American Physical Society (APS), 2023–Present.",
-    keywords: "achievements membership american physical society aps 2023 present member"
+    keywords: "academic highlights achievements membership american physical society aps 2023 present member"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Membership — Astronomy Club, Universiti Sains Malaysia (2019–2023)",
     snippet: "Elected Student Representative (Exco) 2019–2020. Member 2019–2023. Represented students from 10+ nationalities. Stargazing, public outreach, workshops.",
-    keywords: "achievements astronomy club universiti sains malaysia usm elected student representative exco 2019 2020 2023 stargazing outreach workshops colloquia"
+    keywords: "academic highlights achievements astronomy club universiti sains malaysia usm elected student representative exco 2019 2020 2023 stargazing outreach workshops colloquia"
   },
   {
-    page: "achievements.html", pageLabel: "Achievements",
+    page: "academic_highlights.html", pageLabel: "Academic Highlights",
     title: "Membership — Persatuan Sains Fizik USM (Physical Science Society)",
     snippet: "Member of Persatuan Sains Fizik USM (Physical Science Society), Universiti Sains Malaysia, 2019–2023. Physics colloquia, workshops, coffee talks.",
-    keywords: "achievements persatuan sains fizik usm physical science society universiti sains malaysia 2019 2023 colloquia workshops coffee talks"
+    keywords: "academic highlights achievements persatuan sains fizik usm physical science society universiti sains malaysia 2019 2023 colloquia workshops coffee talks"
   },
 
   /* ══════════════════════════════════════════════════
@@ -576,215 +576,5 @@ window.AK_SEARCH_IDX = [
     title: "Mentee — Neyaz Ahmed (SUST / North South University)",
     snippet: "Petroleum Engineering BSc (Shahjalal University of Science and Technology), Applied Mathematics & Computer Science MSc (North South University). Mentoring focus: Python, C++, MATLAB, ML; web development (HTML, CSS); Neural ODE & Traffic Flow Modeling.",
     keywords: "academic experience mentee neyaz ahmed shahjalal university science technology sust north south university petroleum engineering applied mathematics computer science python c++ matlab machine learning web development html css neural ode traffic flow modeling mentorship"
-  },
-
-  /* ══════════════════════════════════════════════════
-     BLOG / NOTES  (notes.html)
-  ══════════════════════════════════════════════════ */
-
-  /* — Personal Reflections — */
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Why Cosmology?",
-    snippet: "On the questions that first pulled me toward studying the universe, and why I keep returning to them. A note for anyone wondering whether to chase their curiosity.",
-    keywords: "blog notes personal reflections why cosmology motivation curiosity universe questions"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Lessons from My First Research Project",
-    snippet: "What worked, what completely failed, and the things I wish someone had told me before I sent my first email to a professor. Honest mistakes and research life.",
-    keywords: "blog notes personal reflections lessons first research project professor email mistakes research life beginnings"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — On Failure and Slow Progress",
-    snippet: "Most days in research don't feel like a discovery. A short essay on staying motivated when results take months or years to appear.",
-    keywords: "blog notes personal reflections failure slow progress research motivated results mindset resilience process"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Balancing Curiosity and Output",
-    snippet: "How to balance chasing fascinating topics versus the real pressure to publish, ship code, and graduate.",
-    keywords: "blog notes personal reflections balancing curiosity output publish code graduate career productivity"
-  },
-
-  /* — For Aspiring Researchers — */
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Applying to Graduate School",
-    snippet: "A timeline, reading list, and breakdown of what each part of a PhD application is actually testing — SOP, recommendation letters, GRE/PGRE, and finding the right fit.",
-    keywords: "blog notes aspiring researchers applying graduate school phd application sop statement of purpose recommendation letters gre pgre timeline"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Finding Research Internships",
-    snippet: "Where to look for undergraduate research opportunities: REUs, DAAD-RISE, IUSSTF, summer schools. How to time applications and write strong proposals.",
-    keywords: "blog notes aspiring researchers finding research internships reu daad-rise iusstf summer schools undergraduate opportunities applications"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Cold-Emailing Professors",
-    snippet: "How to write the first email to a researcher whose work excites you — what to say, what to never say, and how to follow up without being a nuisance.",
-    keywords: "blog notes aspiring researchers cold emailing professors email researcher follow up networking outreach"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Building Research Collaborations",
-    snippet: "Finding co-authors, navigating long-distance collaborations, joining open-source astronomy projects, and being someone people want to work with.",
-    keywords: "blog notes aspiring researchers building research collaborations co-authors long-distance open-source astronomy projects networking community"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Writing Your First Paper",
-    snippet: "How to turn code, plots, and half-formed ideas into a paper. Tools, structure, and submission tips for first-time authors.",
-    keywords: "blog notes aspiring researchers writing first paper code plots ideas tools structure submission latex"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Choosing a Research Topic",
-    snippet: "Heuristics for spotting topics that are tractable, interesting, and aligned with where you want to be in five years.",
-    keywords: "blog notes aspiring researchers choosing research topic tractable interesting five years career direction"
-  },
-
-  /* — Skill Building — */
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Python for Astrophysics",
-    snippet: "Learning path through numpy, scipy, astropy, healpy, scikit-learn, and JAX for astrophysics work. Small projects to practice each library.",
-    keywords: "blog notes skill building python astrophysics numpy scipy astropy healpy scikit-learn jax programming learning"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Mastering LaTeX & arXiv",
-    snippet: "Setting up LaTeX, writing equations, managing references with BibTeX, and submitting a preprint to arXiv.",
-    keywords: "blog notes skill building mastering latex arxiv equations bibtex preprint submission overleaf"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Reading Research Papers Effectively",
-    snippet: "A three-pass method for cutting through dense astrophysics papers, taking notes that stick, and knowing when to read deeply versus skim.",
-    keywords: "blog notes skill building reading research papers effectively three-pass method astrophysics study skills"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Building a Research Portfolio",
-    snippet: "Setting up a personal site, structuring GitHub repos, and preparing clean talks. Personal brand for researchers.",
-    keywords: "blog notes skill building research portfolio personal site github repos talks personal brand"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Machine Learning Foundations",
-    snippet: "The minimum ML needed for astrophysics: linear algebra, optimization, neural nets, and best practices at the ML–astrophysics intersection.",
-    keywords: "blog notes skill building machine learning foundations linear algebra optimization neural nets deep learning astrophysics"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Blog — Open-Source Astronomy Tools",
-    snippet: "TOPCAT, ds9/DS9, CASA, JupyterLab, Snakemake — a curated tour of software working astronomers use day to day.",
-    keywords: "blog notes skill building open-source astronomy tools topcat ds9 casa jupyterlab snakemake workflow software"
-  },
-
-  /* — Study Notes: Mathematics — */
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Vector Calculus & Tensor Analysis",
-    snippet: "Vector operations, tensor algebra, differential geometry, covariant derivatives, curvature tensors, metric tensor. Applications in general relativity.",
-    keywords: "blog notes study mathematics vector calculus tensor analysis differential geometry covariant derivatives curvature metric tensor general relativity"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Linear Algebra for ML/DL",
-    snippet: "Matrix operations, eigenvalue decomposition, SVD, PCA, and their applications in machine learning algorithms.",
-    keywords: "blog notes study mathematics linear algebra machine learning deep learning matrix eigenvalue svd singular value decomposition pca principal component analysis"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Complex Analysis",
-    snippet: "Complex functions, contour integration, residue theorem, conformal mapping. Essential for quantum mechanics and advanced physics.",
-    keywords: "blog notes study mathematics complex analysis contour integration residue theorem conformal mapping quantum mechanics"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Fourier Analysis",
-    snippet: "Fourier series, Fourier transforms, signal processing, cosmological data analysis, and solving partial differential equations.",
-    keywords: "blog notes study mathematics fourier analysis series transforms signal processing cosmological data pdes partial differential equations"
-  },
-
-  /* — Study Notes: Cosmology — */
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — ΛCDM Model",
-    snippet: "Lambda-Cold Dark Matter model: Friedmann equations, dark energy, dark matter, cosmic microwave background (CMB) physics.",
-    keywords: "blog notes study cosmology lcdm lambda cold dark matter friedmann equations dark energy dark matter cosmic microwave background cmb"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Modified Gravity Theories",
-    snippet: "f(R) gravity, Horndeski theories, DGP, nDGP, Hu-Sawicki model, and their observational signatures in cosmological surveys like LSST.",
-    keywords: "blog notes study cosmology modified gravity theories f(r) gravity horndeski dgp ndgp hu-sawicki observational signatures surveys lsst"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Power Spectrum Analysis",
-    snippet: "Power spectrum fundamentals, correlation functions, galaxy clustering, CMB angular power spectra, and cross-correlation analysis.",
-    keywords: "blog notes study cosmology power spectrum analysis correlation functions galaxy clustering cmb angular cross-correlation statistical methods"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Observational Cosmology",
-    snippet: "Overview of current and future cosmological surveys, data analysis techniques, systematic effects, and parameter estimation methods. Covers LSST and Euclid.",
-    keywords: "blog notes study cosmology observational cosmology surveys lsst euclid data analysis systematic effects parameter estimation"
-  },
-
-  /* — Study Notes: Physics — */
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — General Relativity",
-    snippet: "Complete treatment of Einstein's field equations, spacetime geometry, black holes, gravitational waves, and cosmological applications. Includes problem-solving techniques and physical interpretations.",
-    keywords: "blog notes study physics general relativity einstein field equations spacetime black holes gravitational waves cosmological applications"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Quantum Mechanics",
-    snippet: "Schrödinger equation, quantum operators, uncertainty principle, quantum harmonic oscillator, and applications to atomic physics. Includes computational quantum mechanics methods.",
-    keywords: "blog notes study physics quantum mechanics schrodinger equation operators uncertainty principle harmonic oscillator atomic physics computational"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Statistical Mechanics",
-    snippet: "Boltzmann distribution, partition functions, phase transitions, critical phenomena, and applications to condensed matter physics and cosmology.",
-    keywords: "blog notes study physics statistical mechanics boltzmann distribution partition functions phase transitions critical phenomena condensed matter cosmology"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Electromagnetism",
-    snippet: "Maxwell's equations, electromagnetic waves, relativistic electrodynamics, and applications to particle accelerators and astrophysical phenomena.",
-    keywords: "blog notes study physics electromagnetism maxwell equations em waves relativistic electrodynamics particle accelerators astrophysical phenomena"
-  },
-
-  /* — Study Notes: Miscellaneous — */
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Machine Learning Fundamentals",
-    snippet: "Supervised and unsupervised learning algorithms, neural networks, deep learning architectures, and applications to scientific data analysis and cosmological surveys.",
-    keywords: "blog notes study miscellaneous machine learning fundamentals supervised unsupervised neural networks deep learning architectures scientific data analysis cosmological surveys"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Scientific Computing",
-    snippet: "Python programming for scientific applications, numerical methods, data visualization, and computational tools for physics and cosmology research.",
-    keywords: "blog notes study miscellaneous scientific computing python numpy scipy matplotlib numerical methods data visualization computational tools physics cosmology"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Statistics & Data Analysis",
-    snippet: "Statistical inference, Bayesian analysis, Markov Chain Monte Carlo methods, and their applications to parameter estimation in cosmology and physics.",
-    keywords: "blog notes study miscellaneous statistics data analysis statistical inference bayesian mcmc markov chain monte carlo parameter estimation cosmology physics"
-  },
-  {
-    page: "notes.html", pageLabel: "Blog",
-    title: "Study Notes — Research Methods",
-    snippet: "Academic writing techniques, research methodology, collaboration tools, version control with Git, and best practices for scientific research and publication.",
-    keywords: "blog notes study miscellaneous research methods academic writing methodology collaboration tools version control git scientific research publication best practices"
   }
 ];
